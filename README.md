@@ -5,7 +5,7 @@
 <h3 align="center">Projects</h3>
 
 <p align="center">
-  <a href="[https://iris.relay-mustafas22.workers.dev](https://iris.relay-mustafas22.workers.dev)](https://iris.relay-mustafas22.workers.dev)"><img src="./profile-link-project-iris.svg" alt="Project IRIS"></a>
+  <a href="https://iris.relay-mustafas22.workers.dev"><img src="./profile-link-project-iris.svg" alt="Project IRIS"></a>
   <a href="https://github.com/MustafaS22/LUMEN"><img src="./profile-link-lumen.svg" alt="LUMEN"></a>
   <a href="https://mas-games.itch.io/infinite-chamber"><img src="./profile-link-infinite-chamber.svg" alt="Infinite Chamber"></a>
 </p>
