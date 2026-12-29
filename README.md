@@ -13,7 +13,7 @@
 <h3 align="center">Elsewhere</h3>
 
 <p align="center">
-  <a href="https://mustafa-sherwala-studio.lovelyabbey.chatgpt.site/"><img src="./profile-link-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://mustafasherwala.pages.dev/"><img src="./profile-link-portfolio.svg" alt="Portfolio"></a>
   <a href="https://mas-games.itch.io/"><img src="./profile-link-itch.svg" alt="itch.io"></a>
   <a href="https://www.youtube.com/@Real_Sherwala"><img src="./profile-link-youtube.svg" alt="YouTube"></a>
   <a href="https://www.instagram.com/_mxstafa.2/"><img src="./profile-link-instagram.svg" alt="Instagram"></a>
